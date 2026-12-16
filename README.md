@@ -9,7 +9,8 @@ Experienced in building scalable TypeScript applications and optimizing develope
 - **Languages:** JavaScript (ES6+), TypeScript, Node.js, Java
 - **Frontend:** Angular,React, Next.js, Redux, Tailwind CSS
 - **Backend/DB:** Express, NestJS, PostgreSQL, MongoDB
-- **DevOps & Tools:** Git, Docker, GitHub Actions, Jest (Testing), Cypress(e2e Testing)
+- **DevOps & Tools:** Git, Docker, GitHub, Jest (Testing), Cypress(e2e Testing)
+- **Cloud:** AWS, Azure, Google Cloud.
 
 ## 🤖 Why I'm focused on AI for Software Engineering
 I am passionate about the intersection of LLMs and real-world code. I focus on:
